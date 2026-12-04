@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/CodeHS-IntroIntoPython](https://github.com/MarshMeadow/CodeHS-IntroIntoPython)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # CodeHS-IntroIntoPython
 This repository includes answers and code to every quiz and assignment needed in CodeHS's course called "Intro to Computer Science in Python 3".
 
