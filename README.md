@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/CodeHS-IntroIntoPython](https://github.com/MarshMeadow/CodeHS-IntroIntoPython) — fork of [aditeyapatakoti/CodeHS-IntroIntoPython](https://github.com/aditeyapatakoti/CodeHS-IntroIntoPython)** — mirrored copy for archival; development happens on the upstream repo.
+
+---
+
 > **Backup/clone of [MarshMeadow/CodeHS-IntroIntoPython](https://github.com/MarshMeadow/CodeHS-IntroIntoPython)** — mirrored copy for archival; development happens on the original repo.
 
 ---
